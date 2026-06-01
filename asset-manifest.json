@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/training.github.io/static/css/main.f855e6bc.css",
+    "main.js": "/training.github.io/static/js/main.a0d3f5a3.js",
+    "static/js/453.fd2f0c4a.chunk.js": "/training.github.io/static/js/453.fd2f0c4a.chunk.js",
+    "static/media/logo.svg": "/training.github.io/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/training.github.io/index.html",
+    "main.f855e6bc.css.map": "/training.github.io/static/css/main.f855e6bc.css.map",
+    "main.a0d3f5a3.js.map": "/training.github.io/static/js/main.a0d3f5a3.js.map",
+    "453.fd2f0c4a.chunk.js.map": "/training.github.io/static/js/453.fd2f0c4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.a0d3f5a3.js"
+  ]
+}
